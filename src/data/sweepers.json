@@ -1,0 +1,51 @@
+{
+  "source": "https://github.com/cantstop113/sweepcheck",
+  "sourceFile": "registry/sweepers.json",
+  "license": "CC-BY-4.0",
+  "attribution": "SweepCheck EIP-7702 Sweeper Registry by Manda Mora",
+  "snapshot": "2026-11-28",
+  "delegates": [
+    {
+      "address": "0x7c802f062c67058d0dd40b041204b960e8bde26a",
+      "chain": "base",
+      "label": "EIP-7702 forwarder sweeper (Base)",
+      "evidence": "checked-live",
+      "verified": "2026-11-03"
+    },
+    {
+      "address": "0x9db96924a0b0b9a83fe2368b29539561a9c696d8",
+      "chain": "bsc",
+      "label": "EIP-7702 forwarder sweeper (BNB Chain)",
+      "evidence": "checked-live",
+      "verified": "2026-10-18"
+    },
+    {
+      "address": "0x86e415756170ef48e0e9052b8a8a7bd4783a77ca",
+      "chain": "bsc",
+      "label": "EIP-7702 forwarder sweeper (BNB Chain)",
+      "evidence": "checked-live",
+      "verified": "2026-10-18"
+    },
+    {
+      "address": "0xe25db171b622ce6f9e262a0ac84d73790bb54365",
+      "chain": "bsc",
+      "label": "EIP-7702 forwarder sweeper (BNB Chain)",
+      "evidence": "checked-live",
+      "verified": "2026-10-18"
+    },
+    {
+      "address": "0xa19160b1b01396da5fb72927c033fd71c62d79df",
+      "chain": "bsc",
+      "label": "Forwarder sweeper, destination()-only variant (BNB Chain)",
+      "evidence": "checked-live",
+      "verified": "2026-11-28"
+    },
+    {
+      "address": "0xb038def033abf8bccfc16f917f037dfd1a014217",
+      "chain": "bsc",
+      "label": "Forwarder sweeper, destination()-only variant, large build (BNB Chain)",
+      "evidence": "checked-live",
+      "verified": "2026-11-28"
+    }
+  ]
+}
