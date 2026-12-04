@@ -3,6 +3,8 @@
 **Live demo:** https://eip7702-delegation-checker.vercel.app
 [![CI](https://github.com/ottonielmorais2008-rgb/eip7702-delegation-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/ottonielmorais2008-rgb/eip7702-delegation-checker/actions/workflows/ci.yml)
 
+![The EIP-7702 Delegation Checker showing a delegated EOA with its delegate address](docs/screenshot.png)
+
 A read-only web app that answers one question about an EVM address: is it a plain account, an account that has delegated to a contract with EIP-7702, or a regular smart contract? Paste an address, pick Ethereum, Base or BNB Chain, and it reads the account's code from a public RPC.
 
 There are no API keys, no wallet connection, and nothing is ever signed or sent.
